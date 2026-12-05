@@ -91,10 +91,11 @@ Fine-grained plant classification from real field photos, where species look alm
 
 `Python` `PyTorch` `Transformers` `Computer Vision`
 
-### 🔐 Secure Exam Access System
-A backend that keeps exam papers locked until the right people unlock them together.
-- 🔑 Papers encrypted with **AES-256-GCM**; the key is split with **Shamir's Secret Sharing**, so no single authority can open a paper alone
-- 🛡️ REST APIs with JWT authentication and role-based authorization on every endpoint
+### 🔐 [Secure Exam Question Paper Access System](https://github.com/clearlynew/Secure-Exam-Question-Paper-Access-System) · *Team project with [Hima Prasobh](https://github.com/clearlynew)*
+Keeps exam papers locked until the right people unlock them together, at the right time.
+- 🔑 Papers encrypted with **AES-256-GCM**; the key is split with **Shamir's Secret Sharing** (k-of-n, over GF(256)), so no single authority can open a paper alone
+- ⏰ Time-locked decryption and tamper-evident audit logs; failed unlocks reveal nothing about why they failed
+- 🛡️ **My part:** the backend service: REST APIs with JWT authentication and role-based authorization around the crypto core
 
 `Node.js` `Express` `MongoDB` `JWT` `AES-256-GCM`
 
