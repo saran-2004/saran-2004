@@ -91,8 +91,8 @@ Fine-grained plant classification from real field photos, where species look alm
 
 `Python` `PyTorch` `Transformers` `Computer Vision`
 
-### 🔐 [Secure Exam Question Paper Access System](https://github.com/clearlynew/Secure-Exam-Question-Paper-Access-System/tree/final-integration-v3) · *Team project with [Hima Prasobh](https://github.com/clearlynew) and [Rinu Ann](https://github.com/rinuannvarghese05-bit)*
-Keeps exam papers locked until the right people unlock them together, at the right time.
+### 🔐 [Secure Exam Question Paper Access System](https://github.com/saran-2004/Secure-Exam-Question-Paper-Access-System) · *Team project with [Hima Prasobh](https://github.com/clearlynew) and [Rinu Ann](https://github.com/rinuannvarghese05-bit)*
+Keeps exam papers locked until the right people unlock them together, at the right time. · 🌐 **[Live demo](https://exammmiiitkottayam.vercel.app)**
 - 🔑 Papers encrypted with **AES-256-GCM**; the key is split with **Shamir's Secret Sharing** (k-of-n, over GF(256)), so no single authority can open a paper alone
 - ⏰ Time-locked decryption and an HMAC-chained, tamper-evident audit log; failed unlocks reveal nothing about why they failed
 - 🔄 Rotating refresh tokens with reuse detection, rate limiting, and a CSP-hardened web frontend
