@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Backend &amp; Full-Stack Developer · B.Tech CSE @ IIIT Kottayam · Research Intern @ IIIT Nagpur</b><br/>
-  I build secure REST APIs and full-stack apps, and turn AI/ML models into products people can actually use.
+  I build full-stack apps, and turn AI/ML models into products people can actually use.
 </p>
 
 <p align="center">
